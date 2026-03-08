@@ -1,0 +1,10 @@
+config load "C:\Users\Razvan\Desktop\Licenta\Motor\Motor.ioc"
+project toolchain STM32CubeIDE
+
+SetStructure Advanced
+
+project setCustomFWPath "C:\Users\Razvan\STM32Cube\Repository\STM32Cube_FW_F4_V1.26.2"
+
+project generate 
+
+exit wait

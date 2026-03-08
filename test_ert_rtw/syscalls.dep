@@ -1,0 +1,2 @@
+syscalls.o: \
+ C:/Users/Razvan/Desktop/LICENT~2/Motor/STM32CubeIDE/Application/User/Core/syscalls.c
